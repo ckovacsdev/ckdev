@@ -1,0 +1,148 @@
+.showcase-card{
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--panel);
+    overflow: hidden;
+}
+
+/* The preview is the whole top of the card: a browser window with a phone in front of its empty left side */
+.showcase-preview{
+    position: relative;
+    display: block;
+    padding: 1.75rem 1.75rem 0;
+    border-block-end: 1px solid var(--line);
+    background: var(--panel-raised);
+    text-decoration: none;
+    overflow: hidden;
+}
+
+.showcase-browser,
+.showcase-phone{
+    transition: translate 0.35s var(--ease-out);
+}
+.showcase-preview:hover .showcase-browser,
+.showcase-preview:focus-visible .showcase-browser{
+    translate: 0 -4px;
+}
+.showcase-preview:hover .showcase-phone,
+.showcase-preview:focus-visible .showcase-phone{
+    translate: 0 -8px;
+}
+
+/* The window runs off the bottom edge, so only its top sits inside the card */
+.showcase-browser{
+    inline-size: 84%;
+    margin-inline-start: auto;
+    margin-block-end: -9%;
+    border: 1px solid var(--line-strong);
+    border-radius: 8px 8px 0 0;
+    background: #000;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgb(0 0 0 / 0.45);
+}
+
+.showcase-browser-bar{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.45rem 0.65rem;
+    border-block-end: 1px solid var(--line);
+    background: var(--panel);
+}
+
+.showcase-browser-dots{
+    display: inline-flex;
+    gap: 0.3rem;
+}
+.showcase-browser-dots i{
+    inline-size: 0.5rem;
+    block-size: 0.5rem;
+    border-radius: 50%;
+    background: var(--line-strong);
+}
+
+.showcase-browser-url{
+    flex: 1;
+    max-inline-size: 16rem;
+    margin-inline: auto;
+    padding: 0.1rem 0.6rem;
+    border-radius: 5px;
+    background: var(--panel-raised);
+    color: var(--text-faint);
+    font-size: 0.72rem;
+    text-align: center;
+}
+
+.showcase-preview img{
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+}
+
+.showcase-phone{
+    position: absolute;
+    inset-block-end: 1.25rem;
+    inset-inline-start: 1.75rem;
+    inline-size: 21%;
+    padding: 5px;
+    border: 1px solid var(--line-strong);
+    border-radius: 18px;
+    background: #050505;
+    box-shadow: 0 16px 40px rgb(0 0 0 / 0.6);
+}
+.showcase-phone img{
+    border-radius: 13px;
+}
+
+.showcase-foot{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+}
+
+.showcase-title{
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.showcase-tech{
+    margin-block-start: 0.2rem;
+    color: var(--text-muted);
+    font-family: var(--font-accent);
+    font-size: 0.82rem;
+    letter-spacing: 0.02em;
+}
+
+.showcase-actions{
+    display: flex;
+    flex-shrink: 0;
+    gap: 0.5rem;
+}
+
+@media screen and (max-width: 640px){
+    .showcase-preview{
+        padding: 1.1rem 1.1rem 0;
+    }
+    .showcase-browser{
+        inline-size: 88%;
+    }
+    .showcase-browser-dots{
+        display: none;
+    }
+    .showcase-phone{
+        inset-block-end: 0.75rem;
+        inset-inline-start: 0.9rem;
+        inline-size: 22%;
+        padding: 3px;
+        border-radius: 12px;
+    }
+    .showcase-phone img{
+        border-radius: 9px;
+    }
+    .showcase-foot{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

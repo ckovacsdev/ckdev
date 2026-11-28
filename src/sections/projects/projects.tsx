@@ -2,6 +2,9 @@ import { ProjectCard, type ProjectCardProps } from '../../components/project-car
 import { Section } from '../../components/section/section';
 import { AiDocDetails } from '../../components/case-study/ai-doc-details';
 import { PlatformDetails } from '../../components/case-study/platform-details';
+import { ShowcaseCard, type ShowcaseCardProps } from '../../components/showcase-card/showcase-card';
+import aczDesktop from '../../assets/aczapan/desktop.jpg';
+import aczMobile from '../../assets/aczapan/mobile.jpg';
 import './projects.css';
 
 const PROJECTS: ProjectCardProps[] = [
@@ -29,10 +32,30 @@ const PROJECTS: ProjectCardProps[] = [
     },
 ];
 
+const SIDE_PROJECTS: ShowcaseCardProps[] = [
+    {
+        title: 'Anna Cuciurean-Zapan Portfolio',
+        tech: 'React | TypeScript | Motion',
+        liveUrl: 'https://aczapan.com',
+        repoUrl: 'https://github.com/ckovacsdev/acz',
+        preview: { desktop: aczDesktop, mobile: aczMobile },
+    },
+];
+
 export const Projects = () => (
-    <Section id='work' title='Professional Projects'>
-        <div className='projects-list'>
-            {PROJECTS.map((project) => <ProjectCard key={project.title} {...project} />)}
+    <Section id='work' title='Work'>
+        <div className='projects-group'>
+            <h3 className='projects-group-title'>Professional Projects</h3>
+            <div className='projects-list'>
+                {PROJECTS.map((project) => <ProjectCard key={project.title} {...project} />)}
+            </div>
+        </div>
+
+        <div className='projects-group'>
+            <h3 className='projects-group-title'>Projects</h3>
+            <div className='projects-list'>
+                {SIDE_PROJECTS.map((project) => <ShowcaseCard key={project.title} {...project} />)}
+            </div>
         </div>
     </Section>
 );
