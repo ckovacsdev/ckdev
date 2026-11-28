@@ -23,7 +23,7 @@ export const ProjectCard = ({ title, tech, summary, stats, link, children }: Pro
         <article className='project-card'>
             <div className='project-card-head'>
                 <div>
-                    <h3 className='project-card-title'>{title}</h3>
+                    <h4 className='project-card-title'>{title}</h4>
                     <p className='project-card-tech'>{tech}</p>
                 </div>
                 {link && (
