@@ -2,7 +2,7 @@ import { REPO_URL } from '../../data/links';
 import './footer.css';
 
 const BUILD_YEAR = 2026;
-const LAST_UPDATED = 'November 2026';
+const LAST_UPDATED = 'December 2026';
 
 export const Footer = () => {
     return (
