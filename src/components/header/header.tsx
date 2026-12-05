@@ -7,7 +7,6 @@ const SECTIONS = [
     { id: 'work', label: 'Work' },
     { id: 'experience', label: 'Experience' },
     { id: 'skills', label: 'Skills' },
-    { id: 'about', label: 'About' },
     { id: 'contact', label: 'Contact' },
 ];
 // 'top' is the profile: while it's in view no section link is current
