@@ -95,8 +95,9 @@ const monthLabels = (weeks: (Day | null)[][]) => {
             }
         }
     });
-    // Drop a label that would collide with the next one
-    return labels.filter((l, i) => !labels[i + 1] || labels[i + 1].index - l.index >= 3);
+    // Drop a label that would collide with the next one, or run past the last week and make the chart scroll
+    const next = (i: number) => labels[i + 1]?.index ?? weeks.length;
+    return labels.filter((l, i) => next(i) - l.index >= 3);
 };
 
 const describe = (day: Day) => {
