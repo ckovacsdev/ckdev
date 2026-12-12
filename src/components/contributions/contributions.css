@@ -90,6 +90,12 @@
     font-size: 0.75rem;
 }
 
+.contributions-links{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+}
+
 .contributions-link{
     color: var(--text-muted);
     text-decoration: none;

@@ -1,8 +1,11 @@
 import { REPO_URL } from '../../data/links';
 import './footer.css';
 
-const BUILD_YEAR = 2026;
-const LAST_UPDATED = 'December 2026';
+// Both come from the date of the build that deployed the site
+const BUILT = new Date(__BUILD_DATE__);
+const ZONE = 'America/New_York';
+const BUILD_YEAR = new Intl.DateTimeFormat('en-US', { year: 'numeric', timeZone: ZONE }).format(BUILT);
+const LAST_UPDATED = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: ZONE }).format(BUILT);
 
 export const Footer = () => {
     return (
