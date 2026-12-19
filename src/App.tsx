@@ -16,8 +16,8 @@ function App() {
 			<Header />
 			<main className='column'>
 				<Profile />
-				<Contributions />
 				<Projects />
+				<Contributions />
 				<Experience />
 				<Skills />
 				<Contact />

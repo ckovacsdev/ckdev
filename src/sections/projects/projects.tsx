@@ -5,9 +5,6 @@ import { PlatformDetails } from '../../components/case-study/platform-details';
 import { ShowcaseCard, type ShowcaseCardProps } from '../../components/showcase-card/showcase-card';
 import aczDesktop from '../../assets/aczapan/desktop.jpg';
 import aczMobile from '../../assets/aczapan/mobile.jpg';
-import ckdevDesktop from '../../assets/ckdev/desktop.jpg';
-import ckdevMobile from '../../assets/ckdev/mobile.jpg';
-import { REPO_URL } from '../../data/links';
 import './projects.css';
 
 const PROJECTS: ProjectCardProps[] = [
@@ -42,13 +39,6 @@ const SIDE_PROJECTS: ShowcaseCardProps[] = [
         liveUrl: 'https://aczapan.com',
         repoUrl: 'https://github.com/ckovacsdev/acz',
         preview: { desktop: aczDesktop, mobile: aczMobile },
-    },
-    {
-        title: 'ckovacs.dev (this site)',
-        tech: 'React | TypeScript | Cloudflare Workers',
-        liveUrl: 'https://ckovacs.dev',
-        repoUrl: REPO_URL,
-        preview: { desktop: ckdevDesktop, mobile: ckdevMobile },
     },
 ];
 
