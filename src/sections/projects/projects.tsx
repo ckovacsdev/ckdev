@@ -5,9 +5,6 @@ import { PlatformDetails } from '../../components/case-study/platform-details';
 import { ShowcaseCard, type ShowcaseCardProps } from '../../components/showcase-card/showcase-card';
 import aczDesktop from '../../assets/aczapan/desktop.jpg';
 import aczMobile from '../../assets/aczapan/mobile.jpg';
-import ckdevDesktop from '../../assets/ckdev/desktop.jpg';
-import ckdevMobile from '../../assets/ckdev/mobile.jpg';
-import { REPO_URL } from '../../data/links';
 import './projects.css';
 
 const PROJECTS: ProjectCardProps[] = [
@@ -43,13 +40,6 @@ const SIDE_PROJECTS: ShowcaseCardProps[] = [
         repoUrl: 'https://github.com/ckovacsdev/acz',
         preview: { desktop: aczDesktop, mobile: aczMobile },
     },
-    {
-        title: 'ckovacs.dev (this site)',
-        tech: 'React | TypeScript | Cloudflare Workers',
-        liveUrl: 'https://ckovacs.dev',
-        repoUrl: REPO_URL,
-        preview: { desktop: ckdevDesktop, mobile: ckdevMobile },
-    },
 ];
 
 export const Projects = () => (
@@ -62,7 +52,7 @@ export const Projects = () => (
         </div>
 
         <div className='projects-group'>
-            <h3 className='projects-group-title'>Projects</h3>
+            <h3 className='projects-group-title'>Side Projects</h3>
             <div className='projects-list'>
                 {SIDE_PROJECTS.map((project) => <ShowcaseCard key={project.title} {...project} />)}
             </div>

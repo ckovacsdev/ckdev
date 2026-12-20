@@ -27,11 +27,11 @@ export const PlatformDetails = () => {
                 <dl className='details-stack'>
                     <div className='details-stack-row'>
                         <dt className='details-stack-term'> Platform Templates</dt>
-                        <dd className='details-stack-value'> React | TypeScript | Go Fiber & Echo | .NET Core, Minimal & Standard | Python Flask | Apollo GraphQL | TypeScript NPM Library</dd>
+                        <dd className='details-stack-value'> React, TypeScript, Go Fiber & Echo, .NET Core, Minimal & Standard, Python Flask, FastAPI & Library, Apollo GraphQL, TypeScript NPM Library</dd>
                     </div>
                     <div className='details-stack-row'>
                         <dt className='details-stack-term'> Infrastructure Requests </dt>
-                        <dd className='details-stack-value'> Azure Functions | Okta Applications | Azure Workload Identities | RabbitMQ messaging | Snowflake Account Registration </dd>
+                        <dd className='details-stack-value'> Azure Functions, Azure Key Vault, Okta Applications, Azure Workload Identities, RabbitMQ messaging, Snowflake Account Registration </dd>
                     </div>
                 </dl>
             </div>
