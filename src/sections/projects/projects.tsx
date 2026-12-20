@@ -52,7 +52,7 @@ export const Projects = () => (
         </div>
 
         <div className='projects-group'>
-            <h3 className='projects-group-title'>Projects</h3>
+            <h3 className='projects-group-title'>Side Projects</h3>
             <div className='projects-list'>
                 {SIDE_PROJECTS.map((project) => <ShowcaseCard key={project.title} {...project} />)}
             </div>
