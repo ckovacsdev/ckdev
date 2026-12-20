@@ -56,8 +56,8 @@ export const Profile = () => {
                     cursorColor='var(--accent)'
                 />
                 <p className='profile-bio'>
-                    Four years building feature-dense web applications in financial services, primarily focused on developer tools, automation and AI implementation.
-                    I built and own TCW's self-service developer automation platform, implemented firm-wide guardrails for AI usage, and developed AI powered applications for engineering and business users.
+                    Four years building feature-dense web applications in financial services, primarily focused on developer tools, automation and AI tooling.
+                    I built and own TCW's self-service developer automation platform, implemented firm-wide guardrails for AI usage, and developed AI-powered applications for engineering and business users.
                 </p>
             </div>
 
