@@ -17,10 +17,15 @@ import {
     TbComponents,
     TbFileTypePdf,
     TbFingerprint,
+    TbHighlight,
     TbIdBadge2,
     TbKey,
     TbLayoutDashboard,
+    TbMessageChatbot,
+    TbPuzzle,
+    TbShieldCheck,
     TbSquareLetterN,
+    TbTerminal2,
     TbTestPipe,
 } from 'react-icons/tb';
 import { Section } from '../../components/section/section';
@@ -83,6 +88,17 @@ const SKILL_GROUPS: SkillGroup[] = [
             { name: 'Azure Functions', icon: TbBolt },
             { name: 'RabbitMQ', icon: TbArrowsExchange },
             { name: 'Snowflake', icon: TbBrandSnowflake },
+        ],
+    },
+    {
+        title: 'AI Tooling',
+        summary: 'LLM-backed apps, Claude skills for engineers, and guardrails for every AI user.',
+        skills: [
+            { name: 'AI app development', icon: TbMessageChatbot },
+            { name: 'LLM output matching', icon: TbHighlight },
+            { name: 'Claude Skills', icon: TbPuzzle },
+            { name: 'Claude Code', icon: TbTerminal2 },
+            { name: 'Zenity', icon: TbShieldCheck },
         ],
     },
 ];
