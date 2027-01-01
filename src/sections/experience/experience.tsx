@@ -28,12 +28,13 @@ const HISTORY: Entry[] = [
                 dates: 'Jan. 2023 – Present',
                 open: true,
                 highlights: [
-                    'Built the frontend for an AI document analysis platform that evaluates 1,000+ page PDFs in under a minute.',
-                    'Scaled the self-service developer platform from 2 to 12 tech stacks, making it the standard provisioning path for new services org-wide.',
-                    'Automated Key Vault, AMQP, Snowflake, and Okta provisioning with the security team, eliminating 50 manual tickets a month.',
-                    'Developed a config-driven Claude skill builder for TCW engineers that scans for PII and secrets, then drafts skill content with AI in a defined, structured template.',
+                    'Built and own the self-service developer platform, the standard provisioning path for every new service at TCW, cutting setup from 35 minutes of manual work to a 20-second automated request.',
+                    'Grew the platform from 2 to 12 tech stacks, each producing a production-ready GitLab repository with templated code and standardized CI/CD.',
+                    'Automated Key Vault, AMQP, and Snowflake provisioning and, with the security team, Okta app registration, eliminating 50 manual tickets a month.',
+                    "Shipped the React and TypeScript frontend for TCW's AI document analysis system, with live job tracking over Server-Sent Events and a PDF viewer that highlights the exact text behind each AI finding.",
+                    'Developed a config-driven Claude skill builder that scans input for PII and secrets, drafts the skill with AI, and delivers it as a zip file and a GitLab repository.',
                     "Integrated Zenity into TCW's AI security workflow with pre-hook boundaries that block specific agent behaviors, enforcing guardrails for every AI user.",
-                    'Ran a recurring talk series for groups of 40 to 70 engineers on Git, GitLab, and CI/CD to drive platform adoption.',
+                    'Ran a recurring Git, GitLab, and CI/CD talk series for groups of 40 to 70 engineers, and mentored platform interns across two summers.',
                 ],
             },
             {
