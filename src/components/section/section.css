@@ -4,7 +4,6 @@
     scroll-margin-top: var(--header-height);
 }
 
-/* The top line runs the full width of the window, crossing the column rails */
 .section::before{
     content: '';
     position: absolute;

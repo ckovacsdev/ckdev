@@ -5,7 +5,6 @@
     overflow: hidden;
 }
 
-/* The preview is the whole top of the card: a browser window with a phone in front of its empty left side */
 .showcase-preview{
     position: relative;
     display: block;
@@ -29,7 +28,6 @@
     translate: 0 -8px;
 }
 
-/* The window runs off the bottom edge, so only its top sits inside the card */
 .showcase-browser{
     inline-size: 84%;
     margin-inline-start: auto;

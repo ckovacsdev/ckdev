@@ -14,7 +14,6 @@ export type ProjectCardProps = {
     summary: string;
     stats: ProjectStat[];
     link?: { href: string; label: string };
-    // The full write-up, revealed in place by "Read more"
     children?: ReactNode;
 };
 

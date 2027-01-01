@@ -9,7 +9,6 @@ const SECTIONS = [
     { id: 'skills', label: 'Skills' },
     { id: 'contact', label: 'Contact' },
 ];
-// 'top' is the profile: while it's in view no section link is current
 const ids = [ 'top', ...SECTIONS.map((s) => s.id) ];
 
 export const Header = () => {
