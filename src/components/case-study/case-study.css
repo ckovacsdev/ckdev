@@ -1,4 +1,3 @@
-/* The long-form write-up revealed under a project card */
 .details{
     display: flex;
     flex-direction: column;
@@ -13,13 +12,11 @@
     flex-direction: column;
     gap: 0.75rem;
 }
-/* A hairline marks where each new section starts */
 .details-section + .details-section{
     padding-block-start: 1.75rem;
     border-block-start: 1px solid var(--line);
 }
 
-/* Section titles sit a clear step above the challenge titles and body text */
 .details-heading{
     color: var(--text);
     font-size: 1.1rem;

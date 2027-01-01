@@ -90,7 +90,6 @@
     padding: 0.25rem 1.25rem 1.5rem;
 }
 
-/* A card without a write-up ends on its stats row, so it drops the bottom line */
 .project-card-stats:last-child{
     border-block-end: 0;
 }

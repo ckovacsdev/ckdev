@@ -3,9 +3,7 @@
     inset: 0;
     z-index: 0;
     pointer-events: none;
-    /* Kept faint on purpose: it should sit in the margins, not compete with the content */
     opacity: 0.2;
-    /* Strongest at the window edges, gone by the time it reaches the column */
     mask-image: linear-gradient(
         to right,
         #000 0%,

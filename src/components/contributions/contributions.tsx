@@ -6,9 +6,7 @@ import './contributions.css';
 
 const GITHUB_USERNAME = 'ckovacsdev';
 const GITLAB_USERNAME = 'crkovacs11';
-// A public, cached proxy of the GitHub contribution calendar for the last 12 months
 const GITHUB_SOURCE = `https://github-contributions-api.jogruber.de/v4/${GITHUB_USERNAME}?y=last`;
-// GitLab's calendar ({ "YYYY-MM-DD": count }), proxied by worker/index.ts because GitLab sends no CORS headers
 const GITLAB_SOURCE = '/api/gitlab-contributions';
 
 type Level = 0 | 1 | 2 | 3 | 4;
@@ -27,7 +25,6 @@ const isoDate = (time: number) => new Date(time).toISOString().slice(0, 10);
 const getJson = <T,>(url: string, signal: AbortSignal) =>
     fetch(url, { signal }).then((res) => (res.ok ? (res.json() as Promise<T>) : Promise.reject(new Error(`${url}: ${res.status}`))));
 
-// The last year of days, oldest first, ending today (or on GitHub's last day, which follows its own clock)
 const dateRange = (githubDates: string[]) => {
     if (githubDates.length) {
         return githubDates;
@@ -36,8 +33,6 @@ const dateRange = (githubDates: string[]) => {
     return Array.from({ length: 365 }, (_, i) => isoDate(today - (364 - i) * DAY_MS));
 };
 
-// The two sources rate their days on different scales, so levels are drawn again from the combined counts:
-// split the active days into quarters, the way GitHub does
 const withLevels = (days: Omit<Day, 'level'>[]): Day[] => {
     const active = days.map((d) => d.count).filter((n) => n > 0).sort((a, b) => a - b);
     const at = (q: number) => active[Math.min(active.length - 1, Math.floor(active.length * q))] ?? 0;
@@ -57,7 +52,6 @@ const merge = (github: { date: string; count: number }[], gitlab: Record<string,
     }));
 };
 
-// Lay the days out in Sunday-first week columns, padding the first and last weeks
 const toWeeks = (days: Day[]) => {
     const weeks: (Day | null)[][] = [];
     if (!days.length) {
@@ -77,7 +71,6 @@ const toWeeks = (days: Day[]) => {
     return weeks;
 };
 
-// A month label sits over the first week that starts in that month
 const monthLabels = (weeks: (Day | null)[][]) => {
     const labels: { index: number; label: string }[] = [];
     let last = -1;
@@ -89,13 +82,11 @@ const monthLabels = (weeks: (Day | null)[][]) => {
         const month = parseDate(first.date).getUTCMonth();
         if (month !== last) {
             last = month;
-            // Skip a label squeezed in at the very start, before a full month begins
             if (index > 0 || parseDate(first.date).getUTCDate() <= 7) {
                 labels.push({ index, label: MONTH.format(parseDate(first.date)) });
             }
         }
     });
-    // Drop a label that would collide with the next one, or run past the last week and make the chart scroll
     const next = (i: number) => labels[i + 1]?.index ?? weeks.length;
     return labels.filter((l, i) => next(i) - l.index >= 3);
 };
@@ -122,7 +113,6 @@ export const Contributions = () => {
     useEffect(() => {
         const controller = new AbortController();
         const { signal } = controller;
-        // Either source may fail on its own; the chart shows whatever arrived
         Promise.allSettled([
             getJson<{ contributions?: { date: string; count: number }[] }>(GITHUB_SOURCE, signal),
             getJson<Record<string, number>>(GITLAB_SOURCE, signal),
@@ -149,7 +139,6 @@ export const Contributions = () => {
         return () => controller.abort();
     }, []);
 
-    // On narrow screens the chart scrolls sideways; start at the most recent weeks
     useEffect(() => {
         const el = scrollRef.current;
         if (el && state.status === 'ready') {

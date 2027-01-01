@@ -7,7 +7,6 @@ import './experience.css';
 type Role = {
     title: string;
     dates: string;
-    // Starts expanded; every other role starts closed
     open?: boolean;
     highlights: string[];
 };

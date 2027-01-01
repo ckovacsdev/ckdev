@@ -14,10 +14,7 @@ import TextType from '../../components/text-type/TextType';
 import { useCopyEmail } from '../../hooks/useCopyEmail';
 import './profile.css';
 
-// React Bits' Borealis preset
 const BOREALIS = [ '#1effa0', '#14c8b4', '#3a7bff' ];
-
-// The typing cursor blinks for a while after the subtitle is typed, then goes away
 const CURSOR_MS = 10_000;
 
 const Fact = ({ icon: Icon, children }: { icon: IconType; children: ReactNode }) => (

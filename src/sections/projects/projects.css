@@ -8,7 +8,6 @@
     margin-block-start: 2.75rem;
 }
 
-/* Group label with a hairline running out to the column edge */
 .projects-group-title{
     display: flex;
     align-items: center;

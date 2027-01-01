@@ -80,7 +80,6 @@
     }
 }
 
-/* Phones keep the mark and actions; the sections are a short scroll away */
 @media screen and (max-width: 600px){
     .header-nav{
         display: none;

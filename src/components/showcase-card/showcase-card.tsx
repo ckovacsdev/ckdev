@@ -6,7 +6,6 @@ export type ShowcaseCardProps = {
     tech: string;
     liveUrl: string;
     repoUrl: string;
-    // Screenshots shown in a browser frame and a phone frame
     preview: { desktop: string; mobile: string };
 };
 
